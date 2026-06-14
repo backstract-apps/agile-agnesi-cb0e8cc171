@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: agile-agnesi-cb0e8cc171-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: agile-agnesi-cb0e8cc171
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
